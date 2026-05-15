@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "240435042846",
+    "project_id": "ubereats-ui-test",
+    "storage_bucket": "ubereats-ui-test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:240435042846:android:b703de755c2fcd452e2c0f",
+        "android_client_info": {
+          "package_name": "com.uber_recreate.app.uber_eats_recreate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb7B0GEpoWdWUm5pdeXloqbV0hgZrgT5Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
